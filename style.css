@@ -1,0 +1,408 @@
+
+        header{
+            background-color: rgb(242, 242, 242);
+            width: 100%;
+            max-width: 1130px;
+            height: 100px;
+            margin: auto;
+            color: #550505;
+            text-align: center; 
+        }
+
+        body{
+            padding: 50px;
+            border: 9px outset #bd1700;
+            box-shadow: -1px 3px 17px 16px rgba(255,0,0,0.75);
+-webkit-box-shadow: -1px 3px 17px 16px rgba(255,0,0,0.75);
+-moz-box-shadow: -1px 3px 17px 16px rgba(255,0,0,0.75);
+background: rgba(255,0,0,0.24);
+background: radial-gradient(ellipse farthest-corner at center center, rgba(255,0,0,0.24) 1%, #d01e0c 90%);
+background: -webkit-radial-gradient(ellipse farthest-corner at center center, rgba(255,0,0,0.24) 1%, #d01e0c 90%);
+background: -moz-radial-gradient(ellipse farthest-corner at center center, rgba(255,0,0,0.24) 1%, #d01e0c 90%);
+        }
+                .static {
+            width: 100%;
+            max-width: 1130px;
+            height: 50px;
+            margin: auto;
+            position: static;
+            background-color: rgb(151, 96, 96);
+            text-align: center;
+            color: white;
+        }
+ 
+        .fixed {
+            width: 100%;
+            max-width: 1130px;
+            height: 80px;
+            margin: auto;
+            position: fixed;
+            background-color: rgb(99, 39, 48);
+            color: white;
+        }
+ 
+ 
+        #navbar {
+            padding: 10px;
+            position: sticky;
+            top: 0;
+            overflow: hidden;
+            background-color: #a7a7a7;
+            text-align: center;
+        }
+ 
+        a{
+            color: #3b0101;
+            padding: 14px;
+            font-size: 17px;
+        }
+ 
+        footer {
+            width: 100%;
+            max-width: 1130px;
+            height: 80px;
+            margin: auto;
+            background-color: rgb(81, 81, 81);
+            margin: 10px;
+        }
+ 
+        #final {
+            width: 100%;
+            max-width: 1130px;
+            height: 80px;
+            margin: auto;
+            background-color: rgb(0, 0, 0);
+            margin: 10px;
+        }
+        table {
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+.titulo {
+    font-weight: bold;
+    margin-top: 20px;
+}
+table {
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+th, td {
+    border: 1px solid black;
+    padding: 8px 12px;
+}
+th {
+    background-color: rgb(205, 0, 184);
+    color: white;
+}
+
+/* CONTENEDOR GENERAL (MUY IMPORTANTE) */
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* DISPLAY: INLINE */
+.inline {
+    display: inline-block; 
+    width: 120px; 
+    height: 120px; 
+    margin: 5px; 
+    background-size: cover; 
+    background-position: center;
+}
+
+.img1 { background-image: url("./img/Disco1.jpg"); }
+.img2 { background-image: url("./img/Disco2.jpg"); }
+.img3 { background-image: url("./img/Disco3.jpg"); }
+
+/* DISPLAY: BLOCK */
+.block {
+    width: 100%;
+    max-width: 500px;
+    height: 200px;
+    margin: 10px 0;
+    background-size: cover;
+    background-position: center;
+}
+.img4 { background-image: url("./img/Manos1.jpg"); }
+.img5 { background-image: url("./img/Manos2.jpg"); }
+.img6 { background-image: url("./img/Manos3.jpg"); }
+
+/* DISPLAY INLINE-BLOCK */
+.inline-block {
+    flex: 1 1 120px;
+    max-width: 150px;
+    aspect-ratio: 1/1;
+    background-size: cover;
+    background-position: center;     
+}
+.img7 { background-image: url("./img/Relampago1.jpg"); }
+.img8 { background-image: url("./img/Relampago2.jpg"); }
+.img9 { background-image: url("./img/Relampago3.jpg"); }
+
+/* Animaciones */
+.caja {
+    width: 100px;
+    height: 100px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+
+    background-size: cover;
+    background-position: center;
+}
+
+.mover { animation: moverAnim 3s infinite ease-in-out; }
+.escalar { animation: escalarAnim 3s infinite ease-in-out; }
+.rotar { animation: rotarAnim 3s infinite linear; }
+
+.img10 { background-image: url("./img/Planetas1.jpg"); }
+.img11 { background-image: url("./img/Planetas2.jpg"); }
+.img12 { background-image: url("./img/Planetas3.jpg"); }
+
+.color {
+ width: 100px;
+height: 100px;
+background-color: crimson;
+color: white;
+text-align: center;
+display: flex;
+align-items: center;
+justify-content: center;
+margin-bottom: 10px;
+animation: colorAnim 3s infinite ease-in-out;
+ }
+
+
+
+    /* Keyframes */
+    @keyframes moverAnim {
+        0% {
+            transform: translateX(0);
+        }
+ 
+        100% {
+            transform: translateX(150px);
+        }
+    }
+ 
+    @keyframes escalarAnim {
+        0% {
+            transform: scale(1);
+        }
+ 
+        100% {
+            transform: scale(1.5);
+        }
+    }
+ 
+    @keyframes rotarAnim {
+        0% {
+            transform: rotate(0deg);
+        }
+ 
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+ 
+    @keyframes colorAnim {
+        0% {
+            background-color: rgba(121, 0, 0, 0.454);
+        }
+ 
+        100% {
+            background-color: rgb(0, 0, 0);
+        }
+    }
+
+    .roja {
+        width: 50px;
+      height: 50px;
+      position: fixed; /* Requisito para z-index */
+      background-color: rgb(140, 140, 140);
+      top: 20px;
+      left: 20px;
+      z-index: 0;
+    }
+ 
+    .azul {
+        width: 50px;
+      height: 50px;
+      position: fixed;
+      background-color: rgb(55, 55, 55);
+      top: 10px;
+      left: 10px;
+      z-index: 1;
+    }
+
+@media (max-width: 768px) {
+
+    header {
+        height: auto;
+        padding: 10px;
+    }
+
+    .static,
+    footer,
+    #final {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .inline,
+    .inline-block {
+        width: 100%;
+        height: auto;
+    }
+
+    .block {
+        width: 100%;
+    }
+
+    body {
+        padding: 10px;
+    }
+}
+
+/* Menú Dropdown */
+
+.menuSticky{
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            overflow: visible;
+        }
+        .mnu {
+            list-style-type: none;
+            background-color: #8d8b8b;
+            display: flex;
+            justify-content: center;
+        }
+ 
+        li {
+            float: none;
+        }
+ 
+        .opcion {
+            display: inline-block;
+            color: white;
+            text-align: center;
+            padding: 14px;
+            text-decoration: none;
+        }
+ 
+        .dropbtn {
+            display: inline-block;
+            color: white;
+            text-align: center;
+            padding: 14px;
+            text-decoration: none;
+        }
+ 
+        .dropdown {
+            display: inline-block;
+            position: relative;
+        }
+ 
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+            text-align: center;
+        }
+ 
+        a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+        }
+ 
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+/* Carrusel */
+#slideshow {
+    width: 728px;
+    height: 410px;
+    overflow: hidden;
+    margin: 40px auto;
+}
+
+.slide-wrapper {
+    width: 3640px;
+    animation: slide 25s infinite ease-in-out;
+}
+
+.slide {
+    float: left;
+    width: 728px;
+    height: 510px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.imgUno {
+    background-image: url("img/Caset1.jpg");
+}
+
+.imgDos {
+    background-image: url("img/Caset2.jpg");
+}
+
+.imgTres {
+    background-image: url("img/Caset3.jpg");
+}
+
+.imgCuatro {
+    background-image: url("img/Caset4.jpg");
+}
+
+.imgCinco {
+    background-image: url("img/Caset5.jpg");
+}
+
+.number {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 50px;
+}
+
+@keyframes slide {
+    0%   { margin-left: 0px; }
+    15%  { margin-left: 0px; }
+
+    20%  { margin-left: -728px; }
+    35%  { margin-left: -728px; }
+
+    40%  { margin-left: -1456px; }
+    55%  { margin-left: -1456px; }
+
+    60%  { margin-left: -2184px; }
+    75%  { margin-left: -2184px; }
+
+    80%  { margin-left: -2912px; }
+    95%  { margin-left: -2912px; }
+
+    100% { margin-left: 0px; }
+}
